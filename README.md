@@ -15,6 +15,13 @@ Included resources should be directly related to at least one of:
 - Safety, robustness, or evaluation of GUI agents
 - Tooling or frameworks used to build GUI agents
 
+## 2026
+
+### Benchmarks & Datasets
+
+- [ClawBench: Can AI Agents Complete Everyday Online Tasks?](https://arxiv.org/abs/2604.08523) (Apr. 2026)<br>
+  Links: [Code](https://github.com/reacher-z/ClawBench), [Website](https://claw-bench.com/)
+
 ## 2025
 
 ### Benchmarks & Datasets
