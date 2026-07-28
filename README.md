@@ -19,6 +19,10 @@ Included resources should be directly related to at least one of:
 
 ### Benchmarks & Datasets
 
+- [ClawBench: Benchmarking AI Web Agents on Real-World Online Tasks](https://arxiv.org/abs/2503.05860) (2025)  
+  Links: [Code](https://github.com/TIGER-AI-Lab/ClawBench), [Website](https://claw-bench.com/)  
+  A live-site benchmark with V1 and V2 suites, isolated browser runs, and replayable execution evidence.
+
 - [A3: Android Agent Arena for Mobile GUI Agents](https://arxiv.org/abs/2501.01149) (Jan. 2025)  
   Links: [Website](https://yuxiangchai.github.io/Android-Agent-Arena/)
 
