@@ -15,6 +15,13 @@ Included resources should be directly related to at least one of:
 - Safety, robustness, or evaluation of GUI agents
 - Tooling or frameworks used to build GUI agents
 
+## 2026
+
+### Models & Agents
+
+- [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) (Dec. 2026, arXiv)  
+  Links: [Code](https://huggingface.co/sungguk/TickCUA-0.2M), [Website](https://sunggukcha.github.io/tickcua/), [Dataset](https://huggingface.co/datasets/sungguk/TickCUA-Boards)
+
 ## 2025
 
 ### Benchmarks & Datasets
